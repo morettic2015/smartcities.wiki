@@ -1,1 +1,1 @@
-Welcome to the smartcities wiki!
+Smartcities framework a platform for centralizing the collection, analysis and integration of structured and unstructured data streams. A real-time data hub enables organizations to develop and manage their real-time, streaming applications on a dedicated, high performance platform that is integrated seamlessly with their existing Hadoop and enterprise systems.
